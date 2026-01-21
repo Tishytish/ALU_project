@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/aaamaan/lab1/src/add_sub.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module add_sub
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/aaamaan/lab1/src/full_adder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/aaamaan/lab1/src/alu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/aaamaan/lab1/tb/alu_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/aaamaan/lab1/tb/add_sub_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module add_sub_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/aaamaan/lab1/tb/full_adder_tb.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder_tb

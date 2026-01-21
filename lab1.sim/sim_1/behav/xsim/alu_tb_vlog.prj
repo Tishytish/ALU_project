@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../src/add_sub.sv" \
+"../../../../src/full_adder.sv" \
+"../../../../src/alu.sv" \
+"../../../../tb/alu_tb.sv" \
+"../../../../tb/add_sub_tb.sv" \
+"../../../../tb/full_adder_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,11 @@
+0.7
+2020.2
+Mar  6 2025
+19:11:35
+C:/Users/aaamaan/lab1/lab1.sim/sim_1/behav/xsim/glbl.v,1734094861,verilog,,,,glbl,,uvm,,,,,,
+C:/Users/aaamaan/lab1/src/add_sub.sv,1768952754,systemVerilog,,C:/Users/aaamaan/lab1/src/full_adder.sv,,add_sub,,uvm,,,,,,
+C:/Users/aaamaan/lab1/src/alu.sv,1768953454,systemVerilog,,C:/Users/aaamaan/lab1/tb/alu_tb.sv,,alu,,uvm,,,,,,
+C:/Users/aaamaan/lab1/src/full_adder.sv,1768951348,systemVerilog,,C:/Users/aaamaan/lab1/src/alu.sv,,full_adder,,uvm,,,,,,
+C:/Users/aaamaan/lab1/tb/add_sub_tb.sv,1768950476,systemVerilog,,C:/Users/aaamaan/lab1/tb/full_adder_tb.sv,,add_sub_tb,,uvm,,,,,,
+C:/Users/aaamaan/lab1/tb/alu_tb.sv,1768950476,systemVerilog,,C:/Users/aaamaan/lab1/tb/add_sub_tb.sv,,alu_tb,,uvm,,,,,,
+C:/Users/aaamaan/lab1/tb/full_adder_tb.sv,1768950476,systemVerilog,,,,full_adder_tb,,uvm,,,,,,

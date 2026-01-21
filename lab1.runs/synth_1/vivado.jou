@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Tue Jan 20 19:52:16 2026
+# Process ID         : 10608
+# Current directory  : C:/Users/aaamaan/lab1/lab1.runs/synth_1
+# Command line       : vivado.exe -log alu.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source alu.tcl
+# Log file           : C:/Users/aaamaan/lab1/lab1.runs/synth_1/alu.vds
+# Journal file       : C:/Users/aaamaan/lab1/lab1.runs/synth_1\vivado.jou
+# Running On         : ECE-MCU2-09
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16892 MB
+# Swap memory        : 2550 MB
+# Total Virtual      : 19442 MB
+# Available Virtual  : 6255 MB
+#-----------------------------------------------------------
+source alu.tcl -notrace
